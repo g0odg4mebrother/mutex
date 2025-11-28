@@ -1,0 +1,11 @@
+C:\Users\влад\Source\Repos\mutex\mutex\bin\Debug\mutex.exe.config
+C:\Users\влад\Source\Repos\mutex\mutex\bin\Debug\mutex.exe
+C:\Users\влад\Source\Repos\mutex\mutex\bin\Debug\mutex.pdb
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.csproj.AssemblyReference.cache
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.Form1.resources
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.Properties.Resources.resources
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.csproj.GenerateResource.cache
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.csproj.CoreCompileInputs.cache
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.exe
+C:\Users\влад\Source\Repos\mutex\mutex\obj\Debug\mutex.pdb
+C:\Users\влад\source\repos\mutex\mutex\obj\Debug\mutex.exe.config
